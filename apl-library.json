@@ -1,20 +1,20 @@
 {
-  "name": "piqp",
-  "package": "piqp",
-  "version": "1.0.0",
-  "title": "مكتبة piqp — مكتبة piqp للغة APL للغة APL",
-  "description": "مكتبة piqp للغة APL. كلمات عربية للغة APL تلف حزمة piqp.",
-  "entry": "piqp_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "piqp"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "piqp"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-piqp"
+ "name": "piqp",
+ "package": "piqp",
+ "version": "1.0.0",
+ "title": "مكتبة piqp للغة APL",
+ "description": "مكتبة piqp للغة APL. كلمات عربية للغة APL تلف حزمة piqp.",
+ "entry": "piqp_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "piqp"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "piqp"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-piqp"
 }
